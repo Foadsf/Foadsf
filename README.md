@@ -1,7 +1,7 @@
-# Dr. Foad Sojoodi Farimani
+# Dr. Foad S. Farimani
 
 **Deep-Tech Co-Founder · Systems Architect · Surgical-Robotics Inventor · Open-Source Builder**  
-Apeldoorn, Netherlands · **[foadsf.github.io](https://foadsf.github.io/)** · **[NovoSurface B.V.](https://novosurface.nl/)** · **[LinkedIn](https://www.linkedin.com/in/fsfarimani/)** · **[ORCID](https://orcid.org/0000-0002-5603-7625)** · **[Stack Overflow (14k+)](https://stackoverflow.com/users/4999991)**
+Apeldoorn, Netherlands · `@fsfarimani` · **[foadsf.github.io](https://foadsf.github.io/)** · **[NovoSurface B.V.](https://novosurface.nl/)** · **[LinkedIn](https://www.linkedin.com/in/fsfarimani/)** · **[ORCID](https://orcid.org/0000-0002-5603-7625)** · **[Stack Overflow (14k+)](https://stackoverflow.com/users/4999991)**
 
 ---
 
