@@ -8,7 +8,7 @@ Apeldoorn, Netherlands · **[foadsf.github.io](https://foadsf.github.io/)** · *
 ### What I Build
 - **Co-founder, [NovoSurface B.V.](https://novosurface.nl/):** Precision electrochemical surface treatment and finishing for high-tech metal components.
 - **System Lead Engineer, NTS Development & Engineering** *(formerly Lead Mechanical Engineer, VDL ETG T&D)*: Delivered across five ASML platforms (TWINSCAN NXT, NXE:3800, EXE:5000, EXE:5200, YieldStar 500) and KLA optical hardware, including doubling High-NA EUV Inconel 718 flexure fatigue life (credited at ASML Technology Conference 2024), chairing the Surface Treatment competence, and architecting the Research Funding Initiative (RFI).
-- **Inventor of PneuAct (PhD, University of Twente):** Fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-safe pneumatic stepper actuator ([IEEE ICRA 2018](https://doi.org/10.1109/icra.2018.8462697), [IEEE RA-L 2020](https://doi.org/10.1109/lra.2020.2974652), [Hackaday](https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/), 2 robotics patents).
+- **Inventor of PneuAct & Co-founder of PneuRobotics (PhD, University of Twente):** Invented a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-safe pneumatic stepper actuator ([IEEE ICRA 2018](https://doi.org/10.1109/icra.2018.8462697), [IEEE RA-L 2020](https://doi.org/10.1109/lra.2020.2974652), [Hackaday](https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/), 2 robotics patents) and co-founded PneuRobotics to commercialize MRI-compatible pneumatic surgical robotics alongside projects such as PneuARMM.
 
 ### Flagship Open-Source Projects (1,590+ Stars across 240 Public Repos)
 | Repository | Focus |
